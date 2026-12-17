@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#11161d" />
+    <script>
+      try {
+        const savedTheme = localStorage.getItem("portfolio-theme");
+        if (savedTheme === "light" || savedTheme === "dark") {
+          document.documentElement.dataset.theme = savedTheme;
+          document.querySelector('meta[name="theme-color"]')?.setAttribute("content", savedTheme === "light" ? "#f4f3ef" : "#11161d");
+        }
+      } catch { /* Use the default dark theme when storage is unavailable. */ }
+    </script>
+    <meta name="description" content="Prankush Kulshrestha — Computer Science and Engineering (AI) undergraduate at NSUT, working across full-stack engineering, document restoration, multimodal AI and optimization." />
+    <meta property="og:title" content="Prankush Kulshrestha — Software Engineering & AI Research" />
+    <meta property="og:description" content="Full-stack applications, secure backend integrations, asynchronous data pipelines and multimodal AI systems." />
+    <meta property="og:type" content="website" />
+    <title>Prankush Kulshrestha — Software Engineering & AI Research</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
